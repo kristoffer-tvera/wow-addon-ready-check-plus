@@ -1,8 +1,8 @@
-## Interface: 120100, 120105
+## Interface: 120100, 120105, 120107
 ## Title: ReadyCheckPlus
 ## Notes: Shows not-ready players after a ready check; gives members a Ready button.
 ## Author: Bzl
-## Version: 12.1.5
+## Version: 12.1.7
 ## SavedVariables: ReadyCheckPlusDB
 
 ReadyCheckPlus.lua
